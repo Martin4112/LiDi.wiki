@@ -4,4 +4,4 @@ I am a student at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be
 
 I worked with the Living Lab Method which consists of four phases: Co-Creation, Exploration, Experimentation and Evaluation
 
-In total I run two iterations. In each iteration I show the architecture of our mock up and explain the communication behavior.
+In total I run two iterations. In each iteration I show the architecture, the observations and the results.
